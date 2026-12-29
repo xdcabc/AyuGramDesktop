@@ -1,0 +1,13 @@
+name: Windows Speed Build
+
+on:
+  push:
+    branches:
+      - speed-ci
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hello
